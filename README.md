@@ -1,5 +1,7 @@
 # Creativilo — SaaS Dashboard Template
 
+Dibuat oleh [Lalu Arif Trasna Ashari](https://github.com/LALUARIFTA)
+
 Dashboard SaaS interaktif, frontend-only (vanilla JavaScript + Vite + Tailwind CSS via CDN).
 Semua teks, angka, dan konten halaman diatur lewat file **data** — untuk rebrand/customize tidak perlu menyentuh kode komponen.
 

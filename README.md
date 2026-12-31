@@ -65,10 +65,14 @@ creativilo_saas_dashboard/
 
 ## Menjalankan
 
+Gunakan Node.js 24 LTS dan npm agar sesuai dengan versi di GitHub Actions. Dari folder hasil clone yang memuat `package-lock.json`:
+
 ```bash
-npm install
-npm run dev        # development server dengan HMR
+npm ci
+npm run dev
 ```
+
+Buka alamat **Local** yang dicetak Vite, lalu pilih **Analytics** dari sidebar. Tampilan memerlukan akses internet untuk memuat Tailwind CSS dari CDN.
 
 ## Build Produksi
 
@@ -99,14 +103,9 @@ Workflow `.github/workflows/deploy.yml` sudah disiapkan: push ke branch `main` �
 
 Aktifkan di repository: **Settings → Pages → Source → GitHub Actions**.
 
-### Push ke GitHub
+### Menerbitkan salinan sendiri
 
-```bash
-git init
-git add .
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/LALUARIFTA/creativilo_saas_dashboard.git
-git push -u origin main
-```
+Pilih **Fork**, lalu klon repositori milikmu dan aktifkan workflow di tab **Actions**. Periksa `git remote -v` sebelum melakukan push: `origin` harus menunjuk ke fork tersebut, bukan ke repositori contoh.
+
+Jalankan **Deploy to GitHub Pages** di tab **Actions** atau kirim perubahan ke `main`. Setelah deployment berhasil, buka **Settings → Pages → Visit site**. Vite memakai jalur aset relatif sehingga situs dapat dipasang di bawah nama repositori salinan.
 

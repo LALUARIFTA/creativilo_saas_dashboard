@@ -5,7 +5,9 @@ Semua teks, angka, dan konten halaman diatur lewat file **data** — untuk rebra
 
 ## Preview
 
-![Creativilo SaaS Dashboard Preview](./assets/preview.png)
+**[Buka demo Creativilo](https://laluarifta.github.io/creativilo_saas_dashboard/)** — pilih **Analytics** untuk melihat tahapan konversi dan sumber kunjungan.
+
+[![Creativilo SaaS Dashboard Preview](./assets/preview.png)](https://laluarifta.github.io/creativilo_saas_dashboard/)
 
 ## Fitur
 
